@@ -16,14 +16,14 @@
 <rect class="bg" x="0.5" y="0.5" width="419" height="225" rx="6"/>
 <text class="title" x="24" y="36">Most used languages</text>
 <rect class="track" x="24" y="52" width="372" height="8" rx="4"/>
-<rect x="24.00" y="52" width="262.41" height="8" fill="#555555"/>
-<rect x="286.41" y="52" width="32.59" height="8" fill="#3572A5"/>
-<rect x="319.00" y="52" width="27.43" height="8" fill="#f1e05a"/>
-<rect x="346.44" y="52" width="13.91" height="8" fill="#4F5D95"/>
-<rect x="360.35" y="52" width="12.96" height="8" fill="#3178c6"/>
-<rect x="373.31" y="52" width="6.86" height="8" fill="#89e051"/>
-<rect x="380.17" y="52" width="4.21" height="8" fill="#00ADD8"/>
-<rect x="384.38" y="52" width="2.49" height="8" fill="#844FBA"/>
+<rect x="24.00" y="52" width="262.28" height="8" fill="#555555"/>
+<rect x="286.28" y="52" width="32.58" height="8" fill="#3572A5"/>
+<rect x="318.86" y="52" width="27.60" height="8" fill="#f1e05a"/>
+<rect x="346.46" y="52" width="13.91" height="8" fill="#4F5D95"/>
+<rect x="360.37" y="52" width="12.96" height="8" fill="#3178c6"/>
+<rect x="373.32" y="52" width="6.85" height="8" fill="#89e051"/>
+<rect x="380.18" y="52" width="4.21" height="8" fill="#00ADD8"/>
+<rect x="384.39" y="52" width="2.49" height="8" fill="#844FBA"/>
 <circle cx="29" cy="84" r="5" fill="#555555"/>
 <text class="value" x="40" y="88">C</text>
 <text class="label" x="200" y="88" text-anchor="end">70.5%</text>
@@ -48,6 +48,6 @@
 <circle cx="219" cy="156" r="5" fill="#844FBA"/>
 <text class="value" x="230" y="160">HCL</text>
 <text class="label" x="390" y="160" text-anchor="end">0.7%</text>
-<text class="foot" x="24" y="196">Updated 2026-11-30 · by code size across owned, non-fork repos</text>
+<text class="foot" x="24" y="196">Updated 2026-12-01 · by code size across owned, non-fork repos</text>
 <text class="foot" x="24" y="212">Excludes markup/templates: HTML, CSS, SCSS, Smarty</text>
 </svg>
