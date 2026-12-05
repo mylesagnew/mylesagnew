@@ -16,38 +16,38 @@
 <rect class="bg" x="0.5" y="0.5" width="419" height="225" rx="6"/>
 <text class="title" x="24" y="36">Most used languages</text>
 <rect class="track" x="24" y="52" width="372" height="8" rx="4"/>
-<rect x="24.00" y="52" width="260.43" height="8" fill="#555555"/>
-<rect x="284.43" y="52" width="32.84" height="8" fill="#3572A5"/>
-<rect x="317.26" y="52" width="28.19" height="8" fill="#f1e05a"/>
-<rect x="345.45" y="52" width="13.81" height="8" fill="#4F5D95"/>
-<rect x="359.26" y="52" width="12.86" height="8" fill="#3178c6"/>
-<rect x="372.12" y="52" width="8.15" height="8" fill="#89e051"/>
-<rect x="380.27" y="52" width="4.18" height="8" fill="#00ADD8"/>
-<rect x="384.45" y="52" width="2.49" height="8" fill="#844FBA"/>
+<rect x="24.00" y="52" width="258.88" height="8" fill="#555555"/>
+<rect x="282.88" y="52" width="32.64" height="8" fill="#3572A5"/>
+<rect x="315.52" y="52" width="28.02" height="8" fill="#f1e05a"/>
+<rect x="343.55" y="52" width="13.73" height="8" fill="#4F5D95"/>
+<rect x="357.27" y="52" width="12.79" height="8" fill="#3178c6"/>
+<rect x="370.06" y="52" width="9.05" height="8" fill="#89e051"/>
+<rect x="379.11" y="52" width="4.16" height="8" fill="#00ADD8"/>
+<rect x="383.27" y="52" width="2.47" height="8" fill="#844FBA"/>
 <circle cx="29" cy="84" r="5" fill="#555555"/>
 <text class="value" x="40" y="88">C</text>
-<text class="label" x="200" y="88" text-anchor="end">70.0%</text>
+<text class="label" x="200" y="88" text-anchor="end">69.6%</text>
 <circle cx="219" cy="84" r="5" fill="#3572A5"/>
 <text class="value" x="230" y="88">Python</text>
 <text class="label" x="390" y="88" text-anchor="end">8.8%</text>
 <circle cx="29" cy="108" r="5" fill="#f1e05a"/>
 <text class="value" x="40" y="112">JavaScript</text>
-<text class="label" x="200" y="112" text-anchor="end">7.6%</text>
+<text class="label" x="200" y="112" text-anchor="end">7.5%</text>
 <circle cx="219" cy="108" r="5" fill="#4F5D95"/>
 <text class="value" x="230" y="112">PHP</text>
 <text class="label" x="390" y="112" text-anchor="end">3.7%</text>
 <circle cx="29" cy="132" r="5" fill="#3178c6"/>
 <text class="value" x="40" y="136">TypeScript</text>
-<text class="label" x="200" y="136" text-anchor="end">3.5%</text>
+<text class="label" x="200" y="136" text-anchor="end">3.4%</text>
 <circle cx="219" cy="132" r="5" fill="#89e051"/>
 <text class="value" x="230" y="136">Shell</text>
-<text class="label" x="390" y="136" text-anchor="end">2.2%</text>
+<text class="label" x="390" y="136" text-anchor="end">2.4%</text>
 <circle cx="29" cy="156" r="5" fill="#00ADD8"/>
 <text class="value" x="40" y="160">Go Template</text>
 <text class="label" x="200" y="160" text-anchor="end">1.1%</text>
 <circle cx="219" cy="156" r="5" fill="#844FBA"/>
 <text class="value" x="230" y="160">HCL</text>
 <text class="label" x="390" y="160" text-anchor="end">0.7%</text>
-<text class="foot" x="24" y="196">Updated 2026-12-04 · by code size across owned, non-fork repos</text>
+<text class="foot" x="24" y="196">Updated 2026-12-05 · by code size across owned, non-fork repos</text>
 <text class="foot" x="24" y="212">Excludes markup/templates: HTML, CSS, SCSS, Smarty</text>
 </svg>
