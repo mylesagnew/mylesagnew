@@ -25,9 +25,10 @@
 | **[host-audit](https://github.com/mylesagnew/host-audit)** | Read-only security and health audits for Linux servers, Windows Server and macOS | Bash · PowerShell | One JSON/SARIF output contract across all three, no false PASS, per-platform attested releases | [![Release](https://img.shields.io/github/v/release/mylesagnew/host-audit?label=release)](https://github.com/mylesagnew/host-audit/releases) |
 | **[azure-syslog](https://github.com/mylesagnew/azure-syslog)** | Hardened rsyslog collector for Azure Landing Zones, deployable from Cloud Shell | Terraform · Ansible | No public IP, Key Vault TLS via managed identity, private Blob archive with tiered retention | Offline-validated |
 | **[java2shell-detection](https://github.com/mylesagnew/java2shell-detection)** | Host-side CVE-2026-114938 (Java2Shell) exposure check | Python · PowerShell | JVM version × CPU feature × intrinsic flags; no network trigger by design | [![test](https://github.com/mylesagnew/java2shell-detection/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/mylesagnew/java2shell-detection/actions/workflows/test.yml) |
+| **[casaos-installation-deb13](https://github.com/mylesagnew/casaos-installation-deb13)** | Installs Docker Engine and CasaOS on Debian 13 with a plan, dry run and full log | Bash · Bats | Docker key fingerprint pinned, CasaOS installer hash-pinned (never piped to bash), HTTPS-only | [![Release](https://img.shields.io/github/v/release/mylesagnew/casaos-installation-deb13?label=release)](https://github.com/mylesagnew/casaos-installation-deb13/releases) |
 | **[poc_opencti](https://github.com/mylesagnew/poc_opencti)** | One-script OpenCTI threat-intel lab on Docker Compose | Bash · Docker | Generated secrets, localhost-bound services, lab-only scope | Lab / PoC |
 
-*Also in the lab: [casaos-installation-deb13](https://github.com/mylesagnew/casaos-installation-deb13) (homelab installer), [velocideploy](https://github.com/mylesagnew/velocideploy) (Velociraptor deployment), [powershell](https://github.com/mylesagnew/powershell).*
+*Also in the lab: [velocideploy](https://github.com/mylesagnew/velocideploy) (Velociraptor deployment), [powershell](https://github.com/mylesagnew/powershell).*
 
 ## 🧰 Free browser tools on mylesagnew.com
 
