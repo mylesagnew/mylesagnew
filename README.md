@@ -10,7 +10,7 @@
 ### What I build
 
 - 🤖 **AI-agent security tooling:** prompt linting, prompt-injection and risk checks, SARIF output, CI gates.
-- ☁️ **Infrastructure resilience and hardening:** Linux/VPS auditing, plus GitHub and Cloudflare backup and recovery.
+- ☁️ **Infrastructure resilience and hardening:** Linux, Windows Server and macOS host auditing, Azure log collection, plus GitHub and Cloudflare backup and recovery.
 - 🛰️ **Threat-intel and SOC enablement:** OpenCTI labs, log and traffic triage, defensive workflows.
 
 ---
@@ -22,7 +22,9 @@
 | **[promptgenie](https://github.com/mylesagnew/promptgenie)** | Lints, scans, tests and runs AI-agent prompts; gates them in CI | Python · GitHub Actions | Prompt-injection and agentic-risk rules, SARIF, threat model | [![CI](https://github.com/mylesagnew/promptgenie/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mylesagnew/promptgenie/actions/workflows/ci.yml) |
 | **[github-backup](https://github.com/mylesagnew/github-backup)** | Mirrors every repo you own (incl. orgs) into checksummed archives; guided restore | Bash · Bats | Token never in argv, traversal-safe extraction, sha256 verification | [![CI](https://github.com/mylesagnew/github-backup/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/mylesagnew/github-backup/actions/workflows/shellcheck.yml) |
 | **[cloudflare-backup](https://github.com/mylesagnew/cloudflare-backup)** | Exports every Cloudflare DNS zone to timestamped BIND files | Bash · curl · jq | Read-only scoped API token, cron-friendly DR | Stable |
-| **[vps-audit](https://github.com/mylesagnew/vps-audit)** | Dependency-free Linux server security and performance audit | Bash · containers | Maintained hardened fork: attested releases, container CI | [![Release](https://img.shields.io/github/v/release/mylesagnew/vps-audit?label=release)](https://github.com/mylesagnew/vps-audit/releases) |
+| **[host-audit](https://github.com/mylesagnew/host-audit)** | Read-only security and health audits for Linux servers, Windows Server and macOS | Bash · PowerShell | One JSON/SARIF output contract across all three, no false PASS, per-platform attested releases | [![Release](https://img.shields.io/github/v/release/mylesagnew/host-audit?label=release)](https://github.com/mylesagnew/host-audit/releases) |
+| **[azure-syslog](https://github.com/mylesagnew/azure-syslog)** | Hardened rsyslog collector for Azure Landing Zones, deployable from Cloud Shell | Terraform · Ansible | No public IP, Key Vault TLS via managed identity, private Blob archive with tiered retention | Offline-validated |
+| **[java2shell-detection](https://github.com/mylesagnew/java2shell-detection)** | Host-side CVE-2026-114938 (Java2Shell) exposure check | Python · PowerShell | JVM version × CPU feature × intrinsic flags; no network trigger by design | [![test](https://github.com/mylesagnew/java2shell-detection/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/mylesagnew/java2shell-detection/actions/workflows/test.yml) |
 | **[poc_opencti](https://github.com/mylesagnew/poc_opencti)** | One-script OpenCTI threat-intel lab on Docker Compose | Bash · Docker | Generated secrets, localhost-bound services, lab-only scope | Lab / PoC |
 
 *Also in the lab: [casaos-installation-deb13](https://github.com/mylesagnew/casaos-installation-deb13) (homelab installer), [velocideploy](https://github.com/mylesagnew/velocideploy) (Velociraptor deployment), [powershell](https://github.com/mylesagnew/powershell).*
@@ -31,13 +33,30 @@
 
 Client-side security utilities. Where it makes sense, your data stays in your browser.
 
+**Check a site or server**
 - **[PQC tester](https://www.mylesagnew.com/pqctest/)**: checks whether a site negotiates post-quantum TLS key exchange.
-- **[Phishing analyser](https://www.mylesagnew.com/phishing-analyser/)**: explainable, rule-based phishing triage for pasted emails.
 - **[Redirect tracer](https://www.mylesagnew.com/redirect-tracer/)**: follows and explains every hop in a redirect chain.
-- **[Network traffic triage](https://www.mylesagnew.com/network-triage/)** and **[Windows event log triage](https://www.mylesagnew.com/windows-event-logs/)**: learn-by-doing triage of Wireshark and Security-log CSVs.
-- **[AI agent prompt library](https://www.mylesagnew.com/tools/ai-agent-prompts.html)**: ten copy-ready system prompts for AI business agents.
+- **[PHP2Shell checker](https://www.mylesagnew.com/php2shell-checker/)**: passive version and header check for CVE-2026-109618/9.
+- **[Ad blocker test](https://www.mylesagnew.com/adblock-test/)**: shows what your blocker hides and stops, with the filter rule behind each check.
 
-More writing and resources: **[AI security](https://www.mylesagnew.com/ai-security/)** · **[Website security baseline](https://www.mylesagnew.com/website-security-baseline.html)** · **[All tools](https://www.mylesagnew.com/tools/)**
+**DNS and site ownership**
+- **[Zone diff](https://www.mylesagnew.com/zone-diff/)** and **[zone review](https://www.mylesagnew.com/zone-review/)**: compare DNS zone files and flag stale, risky or revealing records.
+- **[Site handover](https://www.mylesagnew.com/site-handover/)**: take over or hand back a client site without losing control of any service.
+- **[Renewal runway](https://www.mylesagnew.com/renewal-runway/)**: track domains, certificates, tokens and licences before they lapse.
+- **[Restore drill](https://www.mylesagnew.com/restore-drill/)**: time a DNS, WordPress or Git restore and keep a dated record.
+
+**Triage and review**
+- **[Phishing analyser](https://www.mylesagnew.com/phishing-analyser/)**: explainable, rule-based phishing triage for pasted emails.
+- **[Access log triage](https://www.mylesagnew.com/access-log-triage/)**: finds requests in Apache/Nginx logs that may have got through.
+- **[n8n workflow review](https://www.mylesagnew.com/n8n-review/)**: checks a workflow for open webhooks, secrets and injection before you import it.
+- **[Network traffic triage](https://www.mylesagnew.com/network-triage/)** and **[Windows event log triage](https://www.mylesagnew.com/windows-event-logs/)**: learn-by-doing triage of Wireshark and Security-log CSVs.
+
+**Threat intel and reference**
+- **[Australian ransomware tracker](https://www.mylesagnew.com/australia-ransomware/)**: Australian organisations named on leak sites, refreshed every six hours.
+- **[AI agent prompt library](https://www.mylesagnew.com/tools/ai-agent-prompts.html)**: ten copy-ready system prompts for AI business agents.
+- **[S3 + CloudFront cost calculator](https://www.mylesagnew.com/s3-cloudfront-cost-calculator.html)**: estimate static-site delivery and storage costs.
+
+More writing and resources: **[AI security](https://www.mylesagnew.com/ai-security/)** · **[OSINT workflow](https://www.mylesagnew.com/osint.html)** · **[Website security baseline](https://www.mylesagnew.com/website-security-baseline.html)** · **[All tools](https://www.mylesagnew.com/tools/)**
 
 ---
 
