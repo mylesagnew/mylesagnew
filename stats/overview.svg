@@ -16,7 +16,7 @@
 <rect class="bg" x="0.5" y="0.5" width="419" height="239" rx="6"/>
 <text class="title" x="24" y="36">mylesagnew · GitHub stats</text>
 <text class="label" x="24" y="70">Total stars earned (public repos)</text>
-<text class="value" x="396" y="70" text-anchor="end">9</text>
+<text class="value" x="396" y="70" text-anchor="end">10</text>
 <text class="label" x="24" y="95">Commits to my repos (all time)</text>
 <text class="value" x="396" y="95" text-anchor="end">1,373</text>
 <text class="label" x="24" y="120">Pull requests</text>
@@ -27,5 +27,5 @@
 <text class="value" x="396" y="170" text-anchor="end">1,157</text>
 <text class="label" x="24" y="195">Repositories (public / private)</text>
 <text class="value" x="396" y="195" text-anchor="end">17 / 74</text>
-<text class="foot" x="24" y="226">Updated 2026-12-15 · includes private work as totals only</text>
+<text class="foot" x="24" y="226">Updated 2026-12-16 · includes private work as totals only</text>
 </svg>
