@@ -24,8 +24,8 @@
 <text class="label" x="24" y="145">Issues</text>
 <text class="value" x="396" y="145" text-anchor="end">3</text>
 <text class="label" x="24" y="170">Commits this year</text>
-<text class="value" x="396" y="170" text-anchor="end">1,175</text>
+<text class="value" x="396" y="170" text-anchor="end">0</text>
 <text class="label" x="24" y="195">Repositories (public / private)</text>
 <text class="value" x="396" y="195" text-anchor="end">17 / 77</text>
-<text class="foot" x="24" y="226">Updated 2026-12-31 · includes private work as totals only</text>
+<text class="foot" x="24" y="226">Updated 2027-01-01 · includes private work as totals only</text>
 </svg>
